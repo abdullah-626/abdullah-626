@@ -8,9 +8,7 @@
 <h2>Frontend or full-stack engineer</h2>
 <p>Hi, I’m Abdullah 
 
-Computer Science student at FCAI, Beni-Suef University 
-Focused on Artificial Intelligence and Data Engineering 
-Currently learning a</p>
+Aspiring Applied AI & ML Engineer | CS Undergrad @ FCIS | Building end-to-end ML pipelines (XGBoost, Python, Azure) & experimenting with local LLMs. (145 chars)</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Egypt</sub></p>
 <p><a href="https://github.com/abdullah-626">GitHub</a></p>
