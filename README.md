@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · abdullah-626</sub></p>
 <h1>Abdullah Mohamed Ezzat</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>AI & ML Engineer</h2>
 <p>Hi, I’m Abdullah 
 
 Aspiring Applied AI & ML Engineer | CS Undergrad @ FCIS | Building end-to-end ML pipelines (XGBoost, Python, Azure) & experimenting with local LLMs. (145 chars)</p>
